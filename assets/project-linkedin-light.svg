@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="178" viewBox="0 0 422 178" role="img" aria-label="Linkedin-ai-automation: AI trend intelligence engine: 16+ source registry, URL normalization, Jaccard event clustering, 0–100 scoring, local Ollama / Groq fallback, OAuth 2.0 PKCE publishing &amp; Pillow 1200×1200 graphics.">
+  <title>Linkedin-ai-automation</title>
+  <defs>
+    <clipPath id="cardClip-linkedin-light"><rect x="0.5" y="0.5" width="421" height="177" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip-linkedin-light)">
+    <rect x="0.5" y="0.5" width="421" height="177" rx="12" fill="#f6f8fa"/>
+    <rect x="0" y="0" width="422" height="3.5" fill="#b47d0d"/>
+  </g>
+  <rect x="0.5" y="0.5" width="421" height="177" rx="12" fill="none" stroke="#d5dce6"/>
+
+  <text x="20" y="27" font-size="10" font-weight="600" letter-spacing="1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">02 · AUTONOMOUS PIPELINE</text>
+  <rect x="293" y="14" width="109" height="20" rx="10" fill="#fef9ec" stroke="#f1d58c"/>
+  <text x="347.5" y="27.5" text-anchor="middle" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#926008">₹0 · Local LLM</text>
+
+  <text x="20" y="53" font-size="17" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#0969da">Linkedin-ai-automation</text>
+
+  <text x="20" y="78" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#475569">AI trend intelligence engine: 16+ source registry, URL</text><text x="20" y="94" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#475569">normalization, Jaccard event clustering, 0–100 scoring, local</text><text x="20" y="110" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#475569">Ollama / Groq fallback, OAuth 2.0 PKCE publishing &amp; Pillow</text><text x="20" y="126" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#475569">1200×1200 graphics.</text>
+
+  <line x1="20" y1="143" x2="402" y2="143" stroke="#d5dce6"/>
+  <text x="20" y="162" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">Python · Ollama · SQLite · pytest</text>
+  <text x="402" y="162" text-anchor="end" font-size="10.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#b47d0d">8 test files</text>
+</svg>

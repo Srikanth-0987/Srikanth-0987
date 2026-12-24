@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="178" viewBox="0 0 422 178" role="img" aria-label="portfolio: Responsive personal AI/ML developer portfolio showcasing education, focus areas, and hackathon projects — deployed cleanly on Vercel.">
+  <title>portfolio</title>
+  <defs>
+    <clipPath id="cardClip-portfolio-dark"><rect x="0.5" y="0.5" width="421" height="177" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip-portfolio-dark)">
+    <rect x="0.5" y="0.5" width="421" height="177" rx="12" fill="#161b22"/>
+    <rect x="0" y="0" width="422" height="3.5" fill="#2dd4bf"/>
+  </g>
+  <rect x="0.5" y="0.5" width="421" height="177" rx="12" fill="none" stroke="#243046"/>
+
+  <text x="20" y="27" font-size="10" font-weight="600" letter-spacing="1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#94a3b8">04 · WEB PORTFOLIO</text>
+  <rect x="319" y="14" width="83" height="20" rx="10" fill="#0f2d2c" stroke="#1e4e4b"/>
+  <text x="360.5" y="27.5" text-anchor="middle" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#99f6e4">Live · 200</text>
+
+  <text x="20" y="53" font-size="17" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#60a5fa">portfolio</text>
+
+  <text x="20" y="78" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#94a3b8">Responsive personal AI/ML developer portfolio showcasing</text><text x="20" y="94" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#94a3b8">education, focus areas, and hackathon projects — deployed</text><text x="20" y="110" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#94a3b8">cleanly on Vercel.</text>
+
+  <line x1="20" y1="143" x2="402" y2="143" stroke="#243046"/>
+  <text x="20" y="162" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#94a3b8">HTML · CSS · JavaScript · Vercel</text>
+  <text x="402" y="162" text-anchor="end" font-size="10.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#2dd4bf">● HTTP 200</text>
+</svg>

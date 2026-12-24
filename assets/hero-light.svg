@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="338" viewBox="0 0 860 338" role="img" aria-label="Srikanth Ramtenki — AI/ML Engineer · Generative AI &amp; LLM Applications · Full-Stack. B.TECH AI &amp; ML · GRIET · CLASS OF 2028. 11 original repos, 48 contributions in the last 12 months across 23 active days, peaking in November 2026 with 21 contributions. Code mix excluding notebooks: Python 56.3%, TypeScript 36.4%.">
+  <title>Srikanth Ramtenki — Technical Dossier (Light)</title>
+  <defs>
+    <clipPath id="execBarClip-light"><rect x="522" y="246" width="304" height="14" rx="4"/></clipPath>
+    <style>
+      .bar { animation: grow 0.6s cubic-bezier(.22,1,.36,1) both; }
+      .fade { animation: fadeIn 0.55s ease both; }
+      .pulse { animation: pulseDot 3s ease-in-out infinite; transform-origin: 572px 72px; }
+      @keyframes grow { from { transform: scaleY(0.05); opacity: 0.4; } }
+      @keyframes fadeIn { from { opacity: 0; } }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+      @media (prefers-reduced-motion: reduce) {
+        .bar, .fade, .pulse { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="860" height="338" rx="12" fill="#f2f5f9" stroke="#d5dce6"/>
+
+  <!-- Masthead -->
+  <text x="16" y="25" font-size="10.5" font-weight="700" letter-spacing="1.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#b47d0d">TECHNICAL DOSSIER · EDITION 2026</text>
+  <text x="844" y="25" text-anchor="end" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">HYDERABAD, IN · @SRIKANTH-0987</text>
+  <line x1="14" y1="38" x2="846" y2="38" stroke="#d5dce6"/>
+
+  <!-- Row 1, Tile 1: Editorial Identity -->
+  <rect x="14" y="50" width="524" height="150" rx="12" fill="#ffffff" stroke="#d5dce6"/>
+  <rect x="14" y="64" width="4" height="122" rx="2" fill="#b47d0d"/>
+  <text x="36" y="78" font-size="10.5" font-weight="600" letter-spacing="1.3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#2563eb">B.TECH AI &amp; ML · GRIET · CLASS OF 2028</text>
+  <text x="36" y="122" font-size="37" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#0f172a">Srikanth Ramtenki</text>
+  <text x="36" y="148" font-size="14" font-style="italic" font-family="Georgia, 'Times New Roman', serif" fill="#475569">AI/ML Engineer · Generative AI &amp; LLM Applications · Full-Stack</text>
+  <line x1="36" y1="164" x2="514" y2="164" stroke="#d5dce6" stroke-dasharray="3 3"/>
+  <text x="36" y="183" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#475569">Grounded RAG pipelines, local-first LLM automation &amp; production web interfaces.</text>
+
+  <!-- Row 1, Tile 2: Availability & Verified KPIs -->
+  <rect x="550" y="50" width="296" height="150" rx="12" fill="#ffffff" stroke="#d5dce6"/>
+  <circle class="pulse" cx="572" cy="72" r="4.5" fill="#0d9488"/>
+  <text x="584" y="76" font-size="10.5" font-weight="700" letter-spacing="1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0d9488">OPEN TO INTERNSHIPS</text>
+  <line x1="566" y1="88" x2="830" y2="88" stroke="#d5dce6"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><text x="568" y="114" font-size="22" font-weight="700" fill="#0f172a">11</text><text x="568" y="127" font-size="9.5" letter-spacing="0.8" fill="#475569">ORIGINAL REPOS</text><text x="706" y="114" font-size="22" font-weight="700" fill="#0f172a">48</text><text x="706" y="127" font-size="9.5" letter-spacing="0.8" fill="#475569">CONTRIBS (12M)</text><text x="568" y="152" font-size="22" font-weight="700" fill="#2563eb">23</text><text x="568" y="165" font-size="9.5" letter-spacing="0.8" fill="#475569">ACTIVE DAYS</text><text x="706" y="152" font-size="22" font-weight="700" fill="#b47d0d">2024</text><text x="706" y="165" font-size="9.5" letter-spacing="0.8" fill="#475569">GITHUB SINCE</text></g>
+  <rect x="566" y="174" width="264" height="18" rx="5" fill="#f0fdfa" stroke="#0d9488" stroke-opacity="0.32"/>
+  <text x="698" y="186.5" text-anchor="middle" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0d9488">portfolio1-roan-xi.vercel.app · LIVE</text>
+
+  <!-- Row 2, Tile 3: Activity Momentum Bar Chart -->
+  <rect x="14" y="212" width="476" height="112" rx="12" fill="#ffffff" stroke="#d5dce6"/>
+  <text x="34" y="233" font-size="10" font-weight="700" letter-spacing="1.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">ACTIVITY MOMENTUM · H2 2026</text>
+  <text x="470" y="233" text-anchor="end" font-size="10" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#b47d0d">PEAK: NOV (21)</text>
+  <line x1="34" y1="281" x2="470" y2="281" stroke="#d5dce6" stroke-dasharray="3 3"/>
+  <line x1="34" y1="298" x2="470" y2="298" stroke="#d5dce6"/>
+  <rect class="bar" style="transform-origin:82.0px 298px;animation-delay:0.00s" x="60" y="294" width="44" height="4" rx="3" fill="#cbd5e1"/><text class="fade" style="animation-delay:0.10s" x="82.0" y="289" text-anchor="middle" font-size="10.5" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">1</text><text x="82.0" y="312" text-anchor="middle" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">JUL</text><rect class="bar" style="transform-origin:150.0px 298px;animation-delay:0.06s" x="128" y="294" width="44" height="4" rx="3" fill="#cbd5e1"/><text class="fade" style="animation-delay:0.15s" x="150.0" y="289" text-anchor="middle" font-size="10.5" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">1</text><text x="150.0" y="312" text-anchor="middle" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">AUG</text><rect class="bar" style="transform-origin:218.0px 298px;animation-delay:0.12s" x="196" y="279" width="44" height="19" rx="3" fill="#2563eb"/><text class="fade" style="animation-delay:0.20s" x="218.0" y="274" text-anchor="middle" font-size="10.5" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">9</text><text x="218.0" y="312" text-anchor="middle" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">SEP</text><rect class="bar" style="transform-origin:286.0px 298px;animation-delay:0.18s" x="264" y="267" width="44" height="31" rx="3" fill="#2563eb"/><text class="fade" style="animation-delay:0.25s" x="286.0" y="262" text-anchor="middle" font-size="10.5" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">15</text><text x="286.0" y="312" text-anchor="middle" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">OCT</text><rect class="bar" style="transform-origin:354.0px 298px;animation-delay:0.24s" x="332" y="254" width="44" height="44" rx="3" fill="#b47d0d"/><text class="fade" style="animation-delay:0.30s" x="354.0" y="249" text-anchor="middle" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#b47d0d">21</text><text x="354.0" y="312" text-anchor="middle" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">NOV</text><rect class="bar" style="transform-origin:422.0px 298px;animation-delay:0.30s" x="400" y="294" width="44" height="4" rx="3" fill="#cbd5e1"/><text class="fade" style="animation-delay:0.35s" x="422.0" y="289" text-anchor="middle" font-size="10.5" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">1</text><text x="422.0" y="312" text-anchor="middle" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">DEC</text>
+
+  <!-- Row 2, Tile 4: Verified Code Mix -->
+  <rect x="502" y="212" width="344" height="112" rx="12" fill="#ffffff" stroke="#d5dce6"/>
+  <text x="522" y="233" font-size="10" font-weight="700" letter-spacing="1.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">CODE MIX · EXCL. .IPYNB</text>
+  <text x="826" y="233" text-anchor="end" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">1.75 MB</text>
+  <g clip-path="url(#execBarClip-light)"><rect x="522" y="246" width="171" height="14" fill="#2563eb"/><rect x="693" y="246" width="111" height="14" fill="#b47d0d"/><rect x="804" y="246" width="19" height="14" fill="#0d9488"/><rect x="823" y="246" width="3" height="14" fill="#cbd5e1"/></g>
+  <rect x="522" y="272" width="8" height="8" rx="2" fill="#2563eb"/><text x="535" y="280" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#0f172a">Python <tspan fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">56.3%</tspan></text><rect x="668" y="272" width="8" height="8" rx="2" fill="#b47d0d"/><text x="681" y="280" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#0f172a">TypeScript <tspan fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">36.4%</tspan></text><rect x="522" y="290" width="8" height="8" rx="2" fill="#0d9488"/><text x="535" y="298" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#0f172a">JS / CSS / HTML <tspan fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">6.2%</tspan></text><rect x="668" y="290" width="8" height="8" rx="2" fill="#cbd5e1"/><text x="681" y="298" font-size="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#0f172a">Other <tspan fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">1.1%</tspan></text>
+  <text x="522" y="314" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#475569">Focus: Grounded RAG · Local LLMs · Full-Stack</text>
+</svg>

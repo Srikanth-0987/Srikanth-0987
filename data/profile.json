@@ -1,0 +1,134 @@
+{
+  "name": "Srikanth Ramtenki",
+  "username": "Srikanth-0987",
+  "edition": "TECHNICAL DOSSIER · EDITION 2026",
+  "location": "Hyderabad, IN",
+  "education_eyebrow": "B.TECH AI & ML · GRIET · CLASS OF 2028",
+  "role_line": "AI/ML Engineer · Generative AI & LLM Applications · Full-Stack",
+  "tagline": "Grounded RAG pipelines, local-first LLM automation & production web interfaces.",
+  "availability": "OPEN TO INTERNSHIPS",
+  "portfolio_url": "https://portfolio1-roan-xi.vercel.app",
+  "portfolio_pill": "portfolio1-roan-xi.vercel.app · LIVE",
+  "focus_line": "Focus: Grounded RAG · Local LLMs · Full-Stack",
+  "code_mix_label": "CODE MIX · EXCL. .IPYNB",
+  "code_mix_size": "1.75 MB",
+  "kpis": [
+    { "value": "11", "label": "ORIGINAL REPOS", "tone": "ink" },
+    { "value": "48", "label": "CONTRIBS (12M)", "tone": "ink" },
+    { "value": "23", "label": "ACTIVE DAYS", "tone": "blue" },
+    { "value": "2024", "label": "GITHUB SINCE", "tone": "brass" }
+  ],
+  "monthly_h2_2026": [
+    { "label": "JUL", "value": 1 },
+    { "label": "AUG", "value": 1 },
+    { "label": "SEP", "value": 9 },
+    { "label": "OCT", "value": 15 },
+    { "label": "NOV", "value": 21 },
+    { "label": "DEC", "value": 1 }
+  ],
+  "languages": [
+    { "name": "Python", "pct": 56.3, "tone": "blue" },
+    { "name": "TypeScript", "pct": 36.4, "tone": "brass" },
+    { "name": "JS / CSS / HTML", "pct": 6.2, "tone": "teal" },
+    { "name": "Other", "pct": 1.1, "tone": "barMuted" }
+  ],
+  "links": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn ↗",
+      "url": "https://www.linkedin.com/in/ramtenki-srikanth-1b600737a/"
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio ↗",
+      "url": "https://portfolio1-roan-xi.vercel.app"
+    },
+    {
+      "id": "leetcode",
+      "label": "LeetCode ↗",
+      "url": "https://leetcode.com/u/chintu_143/"
+    },
+    {
+      "id": "x",
+      "label": "X ↗",
+      "url": "https://x.com/chintu_122"
+    },
+    {
+      "id": "discord",
+      "label": "Discord ↗",
+      "url": "https://discord.com/users/srikanth_122"
+    }
+  ],
+  "projects": [
+    {
+      "id": "rag",
+      "index": "01 · FLAGSHIP SYSTEM",
+      "title": "farmer-policy-RAG",
+      "url": "https://github.com/Srikanth-0987/farmer-policy-RAG",
+      "badge": "RAG · Full-Stack",
+      "tone": "blue",
+      "description": "Bilingual (English/Telugu) agricultural policy assistant with 7-route domain router, Qwen3-0.6B + Supabase pgvector hybrid retrieval, cross-encoder reranking, and citation-grounded abstention.",
+      "footer_left": "Next.js 14 · TS · FastAPI · Gemini",
+      "footer_right": "210 files",
+      "footer_right_tone": "brass"
+    },
+    {
+      "id": "linkedin",
+      "index": "02 · AUTONOMOUS PIPELINE",
+      "title": "Linkedin-ai-automation",
+      "url": "https://github.com/Srikanth-0987/Linkedin-ai-automation",
+      "badge": "₹0 · Local LLM",
+      "tone": "brass",
+      "description": "AI trend intelligence engine: 16+ source registry, URL normalization, Jaccard event clustering, 0–100 scoring, local Ollama / Groq fallback, OAuth 2.0 PKCE publishing & Pillow 1200×1200 graphics.",
+      "footer_left": "Python · Ollama · SQLite · pytest",
+      "footer_right": "8 test files",
+      "footer_right_tone": "brass"
+    },
+    {
+      "id": "california",
+      "index": "03 · ML DEPLOYMENT",
+      "title": "california_houceprice",
+      "url": "https://github.com/Srikanth-0987/california_houceprice",
+      "badge": "ML · CI/CD",
+      "tone": "teal",
+      "description": "End-to-end Scikit-Learn regression web app with serialized scaler & model, Gradio UI, Dockerfile, and GitHub Actions deployment workflow for Hugging Face Spaces.",
+      "footer_left": "Python · Sklearn · Gradio · Docker",
+      "footer_right": "Apache-2.0",
+      "footer_right_tone": "muted"
+    },
+    {
+      "id": "portfolio",
+      "index": "04 · WEB PORTFOLIO",
+      "title": "portfolio",
+      "url": "https://github.com/Srikanth-0987/portfolio",
+      "badge": "Live · 200",
+      "tone": "teal",
+      "description": "Responsive personal AI/ML developer portfolio showcasing education, focus areas, and hackathon projects — deployed cleanly on Vercel.",
+      "footer_left": "HTML · CSS · JavaScript · Vercel",
+      "footer_right": "● HTTP 200",
+      "footer_right_tone": "teal"
+    }
+  ],
+  "stack_rows": [
+    {
+      "label": "Languages",
+      "tone": "neutral",
+      "items": ["Python", "TypeScript", "JavaScript", "SQL (PLpgSQL)", "HTML", "CSS", "PowerShell"]
+    },
+    {
+      "label": "GenAI & LLMs",
+      "tone": "brass",
+      "items": ["RAG", "Qwen3 Embeddings", "pgvector", "Reranking", "Ollama", "Gemini API", "Groq API", "Prompt Eng."]
+    },
+    {
+      "label": "AI / ML & Data",
+      "tone": "blue",
+      "items": ["Scikit-Learn", "NumPy", "Pandas", "Matplotlib", "Seaborn", "EDA & Feature Eng."]
+    },
+    {
+      "label": "Web, API & Infra",
+      "tone": "teal",
+      "items": ["Next.js 14", "React 18", "Tailwind CSS", "FastAPI", "Gradio", "REST / OAuth 2.0", "Supabase", "SQLite", "Docker", "GH Actions", "pytest"]
+    }
+  ]
+}
