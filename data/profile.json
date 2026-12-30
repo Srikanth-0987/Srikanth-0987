@@ -7,8 +7,8 @@
   "role_line": "AI/ML Engineer · Generative AI & LLM Applications · Full-Stack",
   "tagline": "Grounded RAG pipelines, local-first LLM automation & production web interfaces.",
   "availability": "OPEN TO INTERNSHIPS",
-  "portfolio_url": "https://portfolio1-roan-xi.vercel.app",
-  "portfolio_pill": "portfolio1-roan-xi.vercel.app · LIVE",
+  "portfolio_url": "https://srikanth-smoky.vercel.app/",
+  "portfolio_pill": "srikanth-smoky.vercel.app · LIVE",
   "focus_line": "Focus: Grounded RAG · Local LLMs · Full-Stack",
   "code_mix_label": "CODE MIX · EXCL. .IPYNB",
   "code_mix_size": "1.75 MB",
@@ -41,7 +41,7 @@
     {
       "id": "portfolio",
       "label": "Portfolio ↗",
-      "url": "https://portfolio1-roan-xi.vercel.app"
+      "url": "https://srikanth-smoky.vercel.app/"
     },
     {
       "id": "leetcode",

@@ -20,7 +20,7 @@ Undergraduate building practical AI applications — from citation-grounded RAG 
       <img alt="LinkedIn" src="./assets/link-linkedin-light.svg" height="28" />
     </picture>
   </a>&nbsp;
-  <a href="https://portfolio1-roan-xi.vercel.app">
+  <a href="https://srikanth-smoky.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg" />
@@ -111,7 +111,7 @@ I focus on turning Machine Learning and modern Generative AI workflows into reli
   <a href="https://github.com/Srikanth-0987/Linkedin-ai-automation">02. Linkedin-ai-automation</a> ·
   <a href="https://github.com/Srikanth-0987/california_houceprice">03. california_houceprice</a> ·
   <a href="https://github.com/Srikanth-0987/portfolio">04. portfolio</a>
-  (<a href="https://portfolio1-roan-xi.vercel.app">live site ↗</a>)
+  (<a href="https://srikanth-smoky.vercel.app/">live site ↗</a>)
 </sub>
 
 <br />
